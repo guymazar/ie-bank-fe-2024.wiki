@@ -2,3 +2,4 @@ Welcome to the IE Bank Wiki! This is a place where you can find all the informat
 
 # Useful links
 
+* [Design document](https://github.com/guymazar/ie-bank-fe-2024/wiki/Design-document)
