@@ -91,3 +91,10 @@ The application follows a CI/CD (Continuous Integration / Continuous Deployment)
 ## Software Quality Assurance (SQA) requirements
 
 ### Test plan
+The testing plan aligns with the application’s development requirements, with the primary goal of ensuring quality and reliability across the newly designed features. The project employs two main testing approaches: Unit tests and Functional tests.
+
+•	Unit Tests: These focus on testing the individual attributes within the Account class to verify their correctness and functionality.
+
+•	Functional Tests: These tests evaluate the system’s various routes, ensuring that they return the appropriate status codes when executed as expected.
+
+These tests run automatically during the backend workflow execution, ensuring the system can reliably retrieve, store, and update information under normal conditions.
