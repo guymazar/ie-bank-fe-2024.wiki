@@ -19,6 +19,7 @@ In summary, this project aims to enhance the IE Bank System by making it more re
 **Developments in Technology**: It is expected that there will be no significant disruptions in the technology stack utilized, which includes Node.js, Python, Flask, SQLAlchemy, and SQLite. Future technological updates must be compatible with the existing system to prevent delays or extensive code refactoring.
 
 **Availability of Azure Services**: There will be consistent access to the necessary hardware (developer laptops, testing environments) and software (development tools, testing suites), which will be maintained throughout the project’s duration.
+
 ### Constraints
 Standard Constraints: 
 The resources will be deployed on Microsoft Azure, which requires compliance with Azure’s deployment schemas and best practices for cloud-native applications. GitHub Actions will be responsible for deploying to the Azure Cloud, adhering to a specific format.
@@ -149,18 +150,101 @@ FR-20: Account Information Export
 <img width="1027" alt="Screenshot 2024-10-13 at 13 42 26" src="https://github.com/user-attachments/assets/95d1aa32-eb7a-41c2-8b39-03a0f9e08145">
 
 ## Non-functional requirements
-
 ### Security
 
+Access Control and Authentication
+	•	Requirement: The application must implement strict access control measures to ensure that only authorised users can access sensitive data and perform critical operations.
+
+Data Encryption
+	•	Requirement: All sensitive data must be encrypted both at rest and in transit to protect against unauthorised access and data breaches.
+
+Vulnerability Management and Patch Management
+	•	Requirement: The application and its underlying infrastructure must be regularly scanned for vulnerabilities, and a structured patch management process must be in place to address identified vulnerabilities promptly.
+
+Incident Response and Logging
+	•	Requirement: The application must have a documented incident response plan to address security incidents effectively, and logging mechanisms should be implemented to track security-related events.
+
+Environment-Specific Security Policies
+	•	Requirement: Security policies must be tailored for each environment (development, testing, staging, production) to ensure that appropriate security controls are applied based on the risk profile of that environment.
+
 ### Availability and reliability
+System Uptime Requirement
+	•	Availability Requirement: The application must maintain an uptime of 99.9% or higher during operational hours, This means that in a given month, the total downtime should not exceed approximately 43.2 minutes.
+
+Scheduled Maintenance Windows
+	•	Availability Requirement: Scheduled maintenance must occur outside of peak operational hours to minimise impact on users, such as midnight to 4 AM
+
+Incident Response and Recovery Time
+	•	Reliability Requirement: The application must have an established incident response plan that guarantees a maximum recovery time objective (RTO) of one hour in the event of a system failure.
+
+Monitoring and Alerting Mechanisms
+	•	Reliability Requirement: The application must implement comprehensive monitoring and alerting systems to detect failures and performance issues in real time.
+
+Regular Performance Testing
+	•	Reliability Requirement: The application must undergo regular performance and load testing to ensure it can handle expected user loads without failure. Testing should be performed at least quarterly
 
 ### Recoverability
 
+Data Backup Frequency
+	•	Requirement: The system must implement automated data backups at least every 24 hours.
+
+Recovery Point Objective (RPO)
+	•	Requirement: The system must have a defined Recovery Point Objective (RPO) of no more than 4 hours.
+
+Recovery Time Objective (RTO)
+	•	Requirement: The system must have a Recovery Time Objective (RTO) of no longer than 1 hour.
+
+Disaster Recovery Plan Documentation
+	•	Requirement: The organisation must maintain an up-to-date Disaster Recovery Plan (DRP) that is reviewed and tested at least annually.
+
+Failover Mechanisms
+	•	Requirement: The system must implement automated failover mechanisms to alternate resources or systems in the event of a failure.
+
 ### Business Continuity
+
+Business Impact Analysis (BIA)
+	•	Requirement: The organisation must conduct a Business Impact Analysis (BIA) at least annually to identify critical business functions and their dependencies.
+
+Continuity of Operations Plan (COOP)
+	•	Requirement: The organisation must develop and maintain a Continuity of Operations Plan (COOP) that outlines procedures for maintaining essential functions during a disaster.
+
+Training and Awareness Programs
+	•	Requirement: The organisation must implement training and awareness programs for all employees on business continuity procedures and roles in the event of a disaster.
+
+Emergency Communication System
+	•	Requirement: The organisation must establish a robust emergency communication system that allows for rapid dissemination of information to all employees during a disaster.
+
+Regular Testing and Review of Plans
+	•	Requirement: The organisation must conduct regular testing and review of its business continuity plans at least twice a year.
 
 ### Cost management
 
+Budget Allocation and Tracking
+	•	Requirement: The system must provide functionality for detailed budget allocation and tracking of all project expenses in real-time.
+
+Cost Estimation Accuracy
+	•	Requirement: The system must facilitate accurate cost estimation by utilising historical data and analytical tools.
+
+Change Control Procedures
+	•	Requirement: The system must implement change control procedures for managing project scope changes that impact costs.
+
+Cost Performance Metrics
+	•	Requirement: The system must provide tools for calculating and reporting cost performance metrics, such as Cost Performance Index (CPI) and Earned Value Management (EVM).
+
+Forecasting and Reporting
+	•	Requirement: The system must support forecasting capabilities to project future costs based on current spending trends and planned activities.
+
 ### System maintenance and support
+
+Regular Updates: As new requirements are developed, the system will undergo periodic maintenance across its various repositories to ensure functionality and compatibility among the application’s components.
+
+Monitoring: Utilising Azure Application Insights and Azure Monitor will enable real-time monitoring of the application. This will notify users based on predefined thresholds concerning various factors, such as website traffic.
+
+Support: The system must provide a user-friendly support interface that allows end users to easily submit support requests and access assistance.
+
+Maintenance: The system must have a defined regular maintenance schedule to perform updates, patches, and system optimizations.
+
+Documentation: Comprehensive documentation will be created and maintained to offer clear instructions for developers working in external environments, as well as to address functionality issues.
 
 ## Software modelling
 
@@ -179,6 +263,8 @@ Editing an Account’s Name:
 
 
 ### Entity relationship diagram
+
+<img width="628" alt="Screenshot 2024-10-13 at 16 28 09" src="https://github.com/user-attachments/assets/6f131aab-e3d2-4fed-8c3e-bf74db1db42f">
 
 ### Data flow diagram
 
