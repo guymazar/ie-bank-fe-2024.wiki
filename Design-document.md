@@ -323,3 +323,5 @@ Unit Tests
 	•	Description: This test creates an Account object and checks that its status attribute is among the valid values (‘Active’, ‘Inactive’, ‘Closed’).
 	•	Validation: The test asserts that the account’s status is one of the allowed values.
 
+You can find the testing directory [here](https://github.com/guymazar/ie-bank-be-2024/tree/main/tests)
+
