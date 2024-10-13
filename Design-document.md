@@ -192,3 +192,42 @@ The testing plan aligns with the application’s development requirements, with 
 •	Functional Tests: These tests evaluate the system’s various routes, ensuring that they return the appropriate status codes when executed as expected.
 
 These tests run automatically during the backend workflow execution, ensuring the system can reliably retrieve, store, and update information under normal conditions.
+
+Functional Tests
+
+	1.	Test: test_get_accounts
+	•	Purpose: To verify that the application can successfully return a list of accounts when the /accounts endpoint is accessed via a GET request.
+	•	Description: This test sends a GET request to the /accounts endpoint and expects a response with a status code of 200, indicating that the request was successful and the resource is available.
+	•	Validation: The test asserts that the response status code is 200.
+	2.	Test: test_dummy_wrong_path
+	•	Purpose: To ensure that accessing an invalid endpoint returns a 404 error.
+	•	Description: This test attempts to access an undefined route /wrong_path. It uses the Flask test client to send a GET request to this invalid path and expects the application to respond with a 404 status code, indicating that the resource was not found.
+	•	Validation: The test asserts that the response status code is 404.
+	3.	Test: test_create_account
+	•	Purpose: To validate that a new account can be created successfully through the /accounts endpoint using a POST request.
+	•	Description: This test sends a POST request to the /accounts endpoint with a JSON payload containing the account details (name, currency, and country). It expects a successful response indicating that the account has been created.
+	•	Validation: The test checks that the response status code is 200.
+	4.	Test: test_account_balance_update
+	•	Purpose: To confirm that the balance of an account can be updated correctly.
+	•	Description: This test instantiates an Account object and assigns a value to its balance attribute. It checks whether the balance reflects the new value.
+	•	Validation: The test asserts that the balance of the account is updated to 250.0.
+	5.	Test: test_invalid_country
+	•	Purpose: To ensure that the system properly validates the country field when creating a new account.
+	•	Description: This test sends a POST request to the /accounts endpoint with a JSON payload that contains an invalid country (including numbers). It expects the system to respond with a status code of 400, indicating a bad request due to invalid input.
+	•	Validation: The test checks that the response status code is 400 and that the response data includes a specific error message about the invalid country.
+
+Unit Tests
+
+	1.	Test: test_create_account
+	•	Purpose: To verify that the Account model correctly initializes its fields when a new account is created.
+	•	Description: This test creates a new instance of the Account class with specified attributes. It checks if the attributes (name, currency, country, account_number, balance, status) are correctly assigned upon instantiation.
+	•	Validation: The test asserts that the name, currency, and country match the input values, that an account_number is generated, that the balance is initialized to 0.0, and that the status is set to ‘Active’.
+	2.	Test: test_account_number_uniqueness
+	•	Purpose: To ensure that account numbers are unique for different accounts.
+	•	Description: This test creates two accounts with different names. It checks that their account numbers are not equal, thus verifying the uniqueness constraint for account numbers.
+	•	Validation: The test asserts that account1.account_number is not equal to account2.account_number.
+	3.	Test: test_status_value
+	•	Purpose: To validate that the account status can only be one of the predefined valid states.
+	•	Description: This test creates an Account object and checks that its status attribute is among the valid values (‘Active’, ‘Inactive’, ‘Closed’).
+	•	Validation: The test asserts that the account’s status is one of the allowed values.
+
