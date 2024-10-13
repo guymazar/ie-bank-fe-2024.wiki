@@ -66,6 +66,88 @@ The application follows a CI/CD (Continuous Integration / Continuous Deployment)
 
 ## Functional requirements
 
+FR-1: User Registration
+
+	•	The system allows users to create a new account by providing a name, currency, and country field.
+
+FR-2: User Query by UID
+
+	•	Users can query the system to retrieve details of a specific user account using the UID.
+
+FR-3: User Update by UID
+
+	•	The system allows users to update specific account details (name, currency, country) using the UID.
+
+FR-4: User Deletion by UID
+
+	•	Users can delete an account from the system by providing the corresponding UID.
+
+FR-5: Home Page Greeting
+
+	•	A home page greets users upon accessing the website.
+
+FR-6: Account Creation Validation
+
+	•	The system validates that name, currency, and country fields are filled in during account creation, with only $ and € as acceptable currency values.
+
+FR-7: Account Edit Validation
+
+	•	When editing account details, the system enforces that the user name must have a minimum length of one character.
+
+FR-8: Country Field Requirement
+
+	•	The system mandates that each account contains a valid country field, which cannot contain numeric characters.
+
+FR-9: Supported HTTP Requests
+
+	•	The system processes only GET, POST, PUT, and DELETE requests to perform account-related operations.
+
+FR-10: Error Handling on Failed Requests
+
+	•	The system provides appropriate error messages when a user operation fails, such as invalid input or missing fields.
+
+FR-11: Display Account Information
+
+	•	Upon query, the system returns and displays the account’s information (name, balance, country, currency).
+
+FR-12: Query All Accounts
+
+	•	Users can retrieve a list of all accounts within the system.
+
+FR-13: RESTful API Interaction
+
+	•	The system exposes RESTful API endpoints for account management operations (create, read, update, delete) which interact with the PostgreSQL database.
+
+FR-14: Web User Interface for Account Management
+
+	•	Users can interact with a web-based UI, built using Vue and styled with CSS, to manage account information.
+
+FR-15: Error Message Display
+
+	•	Error messages are displayed to users whenever there is a validation or processing issue during operations.
+
+FR-16: Database Operations for CRUD
+
+	•	The system relies on PostgreSQL for handling create, read, update, and delete operations for account data.
+
+FR-17: API Call Validation
+
+	•	All backend API calls require proper input validation (e.g., account fields) to ensure correct interactions with the database.
+
+FR-18: Azure Cloud Integration
+
+	•	The system is hosted on Azure Cloud, and all resources are managed through Azure’s CLI or portal.
+
+FR-19: GitHub for Version Control and CI/CD
+
+	•	The system’s codebase is managed in GitHub, and continuous integration and deployment (CI/CD) pipelines are handled via GitHub Actions workflows.
+
+FR-20: Account Information Export
+
+	•	Users can export account information and transaction data for external review or audits.
+
+<img width="1027" alt="Screenshot 2024-10-13 at 13 42 26" src="https://github.com/user-attachments/assets/95d1aa32-eb7a-41c2-8b39-03a0f9e08145">
+
 ## Non-functional requirements
 
 ### Security
@@ -83,6 +165,18 @@ The application follows a CI/CD (Continuous Integration / Continuous Deployment)
 ## Software modelling
 
 ### Use Case and Sequential model
+Access to the Home Page:
+
+<img width="410" alt="Screenshot 2024-10-13 at 13 50 56" src="https://github.com/user-attachments/assets/cc417790-e8c6-41b4-a79c-ed5d4b959048">
+
+Add New Account:
+
+<img width="415" alt="Screenshot 2024-10-13 at 13 51 47" src="https://github.com/user-attachments/assets/a8b4ab00-4a22-4118-a0ed-59112a17b9e7">
+
+Editing an Account’s Name:
+
+<img width="415" alt="Screenshot 2024-10-13 at 13 52 07" src="https://github.com/user-attachments/assets/0b627c45-5403-4b3e-acdb-ef0186780057">
+
 
 ### Entity relationship diagram
 
