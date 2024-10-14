@@ -16,7 +16,7 @@ In summary, this project aims to enhance the IE Bank System by making it more re
 ### Assumptions
 **Availability of Hardware/Software Platform**: It is presumed that the required cloud infrastructure, specifically Azure, will be accessible to facilitate the development, testing, and deployment environments, including the User Acceptance Testing (UAT) environment.
 
-**Developments in Technology**: It is expected that there will be no significant disruptions in the technology stack utilized, which includes Node.js, Python, Flask, SQLAlchemy, and SQLite. Future technological updates must be compatible with the existing system to prevent delays or extensive code refactoring.
+**Developments in Technology**: It is expected that there will be no significant disruptions in the technology stack utilised, which includes Node.js, Python, Flask, PostgreSQL. Future technological updates must be compatible with the existing system to prevent delays or extensive code refactoring.
 
 **Availability of Azure Services**: There will be consistent access to the necessary hardware (developer laptops, testing environments) and software (development tools, testing suites), which will be maintained throughout the project’s duration.
 
@@ -30,7 +30,7 @@ The project is scheduled for delivery by October 14th at 11:59 PM. Additionally,
 Required Tools
 The project utilizes various technologies, depending on the specific components of the application being developed.
 
-	•	Backend: The backend is developed using Python, specifically the Flask framework, alongside a SQLAlchemy and SQLite database for persistent data storage.
+	•	Backend: The backend is developed using Python, specifically the Flask framework, alongside PostgreSQL database for persistent data storage.
 	•	Frontend: The frontend is built with Vue.js, which is used to create the web pages served to users and manage requests to the backend.
 	•	Infrastructure: Bicep technologies are employed to deploy the necessary resources to Azure.
 
@@ -39,16 +39,18 @@ In addition to these technologies, we use GitHub to store all the code developed
 ## General System Description
 
 ### System Context
-The IE Bank application is designed to operate as an interconnected system rather than a standalone entity, leveraging various resources from different sources. The architecture allows for interaction with multiple systems, including a SQLAlchemy and SQLite database and the Azure Cloud Platform for resource management.
+The IE Bank application is designed to operate as an interconnected system rather than a standalone entity, leveraging various resources from different sources. The architecture allows for interaction with multiple systems, including a PostgreSQL database and the Azure Cloud Platform for resource management.
 
 Components:
 
 	•	Frontend: Developed using Vue.js, this component facilitates user interaction with various services within the application.
 	•	Backend: Built with Python, primarily utilizing Flask, the backend manages API calls initiated by the frontend and exposes various RESTful APIs to communicate with the database.
-	•	Database: A SLQAlchemy and SQLite database serves as the persistent data storage solution.
+	•	Database: A PostgreSQL database serves as the persistent data storage solution.
 	•	Azure Cloud Platform: This platform hosts our resources and provides valuable insights into their performance.
 	•	GitHub: GitHub serves as a repository for all our code and enables automated deployment through workflows.
 ### Infrastructure Architecture design
+
+<img width="778" alt="Screenshot 2024-10-14 at 18 39 28" src="https://github.com/user-attachments/assets/52f20769-25a6-4c9a-a82e-e908a8a9f131">
 
 ### Environments design
 
@@ -264,9 +266,12 @@ Editing an Account’s Name:
 
 ### Entity relationship diagram
 
-<img width="628" alt="Screenshot 2024-10-13 at 16 28 09" src="https://github.com/user-attachments/assets/6f131aab-e3d2-4fed-8c3e-bf74db1db42f">
+<img width="400" alt="Screenshot 2024-10-14 at 14 26 17" src="https://github.com/user-attachments/assets/2e34a878-f89a-49d9-8857-e64a29981142">
+
 
 ### Data flow diagram
+
+<img width="779" alt="Screenshot 2024-10-14 at 18 11 01" src="https://github.com/user-attachments/assets/5fb638cd-1a37-428e-9a5d-3490f781e67c">
 
 ## Software Quality Assurance (SQA) requirements
 
